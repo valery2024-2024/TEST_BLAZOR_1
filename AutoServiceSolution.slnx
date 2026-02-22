@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/AutoService.Core/">
+    <Project Path="AutoService.Core/Autoservice.Core.csproj" />
+  </Folder>
+  <Project Path="AutoService.Infrastructure/AutoService.Infrastructure.csproj" />
+  <Project Path="AutoService.Web/AutoService.Web.csproj" />
+</Solution>
